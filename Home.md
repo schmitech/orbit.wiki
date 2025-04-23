@@ -1,1 +1,1 @@
-Welcome to the open-inference-platform wiki!
+Welcome to ORBIT!
